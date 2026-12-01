@@ -42,16 +42,16 @@ Total: **51,892** lines of code across **324** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 12 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 19 |
-| last180d | 2026-06-03 | 0 | 0 | 0 | 0 | 0 | 43 |
-| 360d | 2025-12-05 | 0 | 0 | 0 | 0 | 0 | 101 |
-| last720d | 2024-12-10 | 0 | 0 | 0 | 0 | 0 | 305 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 12 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 19 |
+| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 0 | 43 |
+| 360d | 2025-12-06 | 0 | 0 | 0 | 0 | 0 | 101 |
+| last720d | 2024-12-11 | 0 | 0 | 0 | 0 | 0 | 303 |
 
 ## Distribution status
 
-Reported by **298** distros on [repology.org](https://repology.org/project/at-spi2-core). **72** are ✅ on the latest upstream release, **192** are ⚠️ on an older version.
+Reported by **288** distros on [repology.org](https://repology.org/project/at-spi2-core). **74** are ✅ on the latest upstream release, **182** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -66,7 +66,7 @@ Reported by **298** distros on [repology.org](https://repology.org/project/at-sp
 | Nix unstable | `2.62.1` | ⚠️ outdated |
 | Void | `2.56.5` | ⚠️ outdated |
 | Alpine edge | `2.62.2` | ✅ latest |
-| openSUSE Tumbleweed | `2.62.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.62.2` | ✅ latest |
 
 ## Improve this data
 
@@ -77,4 +77,4 @@ Install metadata for at-spi2-core lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T06:08:15Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T14:15:12Z._
