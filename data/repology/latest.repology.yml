@@ -1,3 +1,36 @@
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: at-spi2-core
+  binname: at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.62.2
+  origversion: 2.62.2-1
+  status: newest
+  summary: Protocol definitions and daemon for D-Bus at-spi
+  licenses:
+    - LGPL-2.1-or-later
+- repo: amazon_2
+  srcname: at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.22.0
+  origversion: 2.22.0-1.amzn2
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: at-spi2-core
+  binname: at-spi2-core-docs
+  visiblename: at-spi2-core-docs
+  version: 2.62.1
+  origversion: 2.62.1-1
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi (documentation)
+  licenses:
+    - LGPL-2.1-or-later
 - repo: adelie_current
   subrepo: user
   srcname: at-spi2-core
@@ -50,6 +83,18 @@
     - fallback-mnt-adelie@repology
   licenses:
     - LGPL-2.0+
+- repo: aosc
+  srcname: desktop-gnome/at-spi2-core
+  binname: at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.58.2
+  origversion: 2.58.2-2
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - gnome
 - repo: aerynos
   srcname: at-spi2-core
   visiblename: at-spi2-core
@@ -92,20 +137,6 @@
     - LGPLv2+
   categories:
     - Unspecified
-- repo: cygwin
-  srcname: at-spi2-core
-  binname: libatspi-doc
-  visiblename: libatspi-doc
-  version: 2.62.2
-  origversion: 2.62.2-1
-  status: newest
-  summary: AT-SPI/D-Bus registry service
-  maintainers:
-    - takashi.yano@cygwin
-  licenses:
-    - LGPL-2.1-or-later
-  categories:
-    - Doc
 - repo: alpine_3_18
   subrepo: main
   srcname: at-spi2-core
@@ -288,16 +319,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - LGPL-2.1-or-later
-- repo: crux_38
-  subrepo: opt
-  srcname: at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.62.2
-  origversion: null
-  status: newest
-  summary: Protocol definitions and daemon for D-Bus at-spi
-  maintainers:
-    - core-ports@crux.nu
 - repo: alpine_3_20
   subrepo: main
   srcname: at-spi2-core
@@ -353,6 +374,32 @@
 - repo: alpine_3_21
   subrepo: main
   srcname: at-spi2-core
+  binname: libatk-1.0
+  visiblename: libatk-1.0
+  version: 2.54.1
+  origversion: 2.54.1-r0
+  status: outdated
+  summary: ATK library accessibility interfaces (1.0)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: at-spi2-core
+  binname: libatk-bridge-2.0
+  visiblename: libatk-bridge-2.0
+  version: 2.54.1
+  origversion: 2.54.1-r0
+  status: outdated
+  summary: GTK+2.0 module that bridges ATK to D-Bus at-spi
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: at-spi2-core
   binname: at-spi2-core
   visiblename: at-spi2-core
   version: 2.54.1
@@ -402,32 +449,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - LGPL-2.1-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: at-spi2-core
-  binname: libatk-1.0
-  visiblename: libatk-1.0
-  version: 2.54.1
-  origversion: 2.54.1-r0
-  status: outdated
-  summary: ATK library accessibility interfaces (1.0)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: at-spi2-core
-  binname: libatk-bridge-2.0
-  visiblename: libatk-bridge-2.0
-  version: 2.54.1
-  origversion: 2.54.1-r0
-  status: outdated
-  summary: GTK+2.0 module that bridges ATK to D-Bus at-spi
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
 - repo: alpine_3_22
   subrepo: main
   srcname: at-spi2-core
@@ -478,441 +499,6 @@
   summary: Languages for package at-spi2-core
   maintainers:
     - fossdd@pwned.life
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core-libs
-  visiblename: at-spi2-core-libs
-  version: 2.56.5
-  origversion: 2.56.5-r0
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi (libraries)
-  maintainers:
-    - fossdd@pwned.life
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: at-spi2-core
-  binname: libatk-1.0
-  visiblename: libatk-1.0
-  version: 2.56.5
-  origversion: 2.56.5-r0
-  status: outdated
-  summary: ATK library accessibility interfaces (1.0)
-  maintainers:
-    - fossdd@pwned.life
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: at-spi2-core
-  binname: libatk-bridge-2.0
-  visiblename: libatk-bridge-2.0
-  version: 2.56.5
-  origversion: 2.56.5-r0
-  status: outdated
-  summary: GTK+2.0 module that bridges ATK to D-Bus at-spi
-  maintainers:
-    - fossdd@pwned.life
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.58.3
-  origversion: 2.58.3-r0
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: at-spi2-core
-  binnames:
-    - at-spi2-core
-    - at-spi2-core-udeb
-    - libatspi2.0-0
-    - libatspi0-udeb
-    - libatspi2.0-dev
-    - gir1.2-atspi-2.0
-    - at-spi2-doc
-  visiblename: at-spi2-core
-  version: 2.38.0
-  origversion: 2.38.0-4+deb11u1
-  status: outdated
-  maintainers:
-    - pkg-a11y-devel@alioth-lists.debian.net
-    - jordi@debian.org
-    - sthibault@debian.org
-  categories:
-    - misc
-- repo: alpine_3_23
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core-dbg
-  visiblename: at-spi2-core-dbg
-  version: 2.58.3
-  origversion: 2.58.3-r0
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi (debug symbols)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core-dev
-  visiblename: at-spi2-core-dev
-  version: 2.58.3
-  origversion: 2.58.3-r0
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi (development files)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core-lang
-  visiblename: at-spi2-core-lang
-  version: 2.58.3
-  origversion: 2.58.3-r0
-  status: outdated
-  summary: Languages for package at-spi2-core
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core-libs
-  visiblename: at-spi2-core-libs
-  version: 2.58.3
-  origversion: 2.58.3-r0
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi (libraries)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core-systemd
-  visiblename: at-spi2-core-systemd
-  version: 2.58.3
-  origversion: 2.58.3-r0
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi (systemd files)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: at-spi2-core
-  binname: libatk-1.0
-  visiblename: libatk-1.0
-  version: 2.58.3
-  origversion: 2.58.3-r0
-  status: outdated
-  summary: ATK library accessibility interfaces (1.0)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: at-spi2-core
-  binname: libatk-bridge-2.0
-  visiblename: libatk-bridge-2.0
-  version: 2.58.3
-  origversion: 2.58.3-r0
-  status: outdated
-  summary: GTK+2.0 module that bridges ATK to D-Bus at-spi
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.60.5
-  origversion: 2.60.5-r0
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core-dbg
-  visiblename: at-spi2-core-dbg
-  version: 2.60.5
-  origversion: 2.60.5-r0
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi (debug symbols)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: manjaro_unstable
-  subrepo: multilib
-  srcname: lib32-at-spi2-core
-  binname: lib32-at-spi2-core
-  visiblename: lib32-at-spi2-core
-  version: 2.62.2
-  origversion: 2.62.2-1
-  status: newest
-  summary: Protocol definitions and daemon for D-Bus at-spi (32-bit)
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core-dev
-  visiblename: at-spi2-core-dev
-  version: 2.60.5
-  origversion: 2.60.5-r0
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi (development files)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core-lang
-  visiblename: at-spi2-core-lang
-  version: 2.60.5
-  origversion: 2.60.5-r0
-  status: outdated
-  summary: Languages for package at-spi2-core
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core-libs
-  visiblename: at-spi2-core-libs
-  version: 2.60.5
-  origversion: 2.60.5-r0
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi (libraries)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core-systemd
-  visiblename: at-spi2-core-systemd
-  version: 2.60.5
-  origversion: 2.60.5-r0
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi (systemd files)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: at-spi2-core
-  binname: libatk-1.0
-  visiblename: libatk-1.0
-  version: 2.60.5
-  origversion: 2.60.5-r0
-  status: outdated
-  summary: ATK library accessibility interfaces (1.0)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: at-spi2-core
-  binname: libatk-bridge-2.0
-  visiblename: libatk-bridge-2.0
-  version: 2.60.5
-  origversion: 2.60.5-r0
-  status: outdated
-  summary: GTK+2.0 module that bridges ATK to D-Bus at-spi
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: at-spi2-core
-  binname: py3-gobject3-atspi
-  visiblename: py3-gobject3-atspi
-  version: 2.60.5
-  origversion: 2.60.5-r0
-  status: outdated
-  summary: PyGObject overrides for AT-SPI (GObject Introspection)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: at-spi2-core
-  binname: py3-gobject3-atspi-pyc
-  visiblename: py3-gobject3-atspi-pyc
-  version: 2.60.5
-  origversion: 2.60.5-r0
-  status: outdated
-  summary: Precompiled Python bytecode for py3-gobject3-atspi
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.62.2
-  origversion: 2.62.2-r0
-  status: newest
-  summary: Protocol definitions and daemon for D-Bus at-spi
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core-dbg
-  visiblename: at-spi2-core-dbg
-  version: 2.62.2
-  origversion: 2.62.2-r0
-  status: newest
-  summary: Protocol definitions and daemon for D-Bus at-spi (debug symbols)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core-dev
-  visiblename: at-spi2-core-dev
-  version: 2.62.2
-  origversion: 2.62.2-r0
-  status: newest
-  summary: Protocol definitions and daemon for D-Bus at-spi (development files)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core-lang
-  visiblename: at-spi2-core-lang
-  version: 2.62.2
-  origversion: 2.62.2-r0
-  status: newest
-  summary: Languages for package at-spi2-core
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core-libs
-  visiblename: at-spi2-core-libs
-  version: 2.62.2
-  origversion: 2.62.2-r0
-  status: newest
-  summary: Protocol definitions and daemon for D-Bus at-spi (libraries)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: at-spi2-core
-  binname: at-spi2-core-systemd
-  visiblename: at-spi2-core-systemd
-  version: 2.62.2
-  origversion: 2.62.2-r0
-  status: newest
-  summary: Protocol definitions and daemon for D-Bus at-spi (systemd files)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: at-spi2-core
-  binname: libatk-1.0
-  visiblename: libatk-1.0
-  version: 2.62.2
-  origversion: 2.62.2-r0
-  status: newest
-  summary: ATK library accessibility interfaces (1.0)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: at-spi2-core
-  binname: libatk-bridge-2.0
-  visiblename: libatk-bridge-2.0
-  version: 2.62.2
-  origversion: 2.62.2-r0
-  status: newest
-  summary: GTK+2.0 module that bridges ATK to D-Bus at-spi
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: at-spi2-core
-  binname: py3-gobject3-atspi
-  visiblename: py3-gobject3-atspi
-  version: 2.62.2
-  origversion: 2.62.2-r0
-  status: newest
-  summary: PyGObject overrides for AT-SPI (GObject Introspection)
-  maintainers:
-    - achill@achill.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_edge
-  subrepo: main
-  srcname: at-spi2-core
-  binname: py3-gobject3-atspi-pyc
-  visiblename: py3-gobject3-atspi-pyc
-  version: 2.62.2
-  origversion: 2.62.2-r0
-  status: newest
-  summary: Precompiled Python bytecode for py3-gobject3-atspi
-  maintainers:
-    - achill@achill.org
   licenses:
     - LGPL-2.1-or-later
 - repo: centos_stream_8
@@ -929,6 +515,432 @@
     - LGPLv2+
   categories:
     - Unspecified
+- repo: alpine_3_22
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core-libs
+  visiblename: at-spi2-core-libs
+  version: 2.56.5
+  origversion: 2.56.5-r0
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi (libraries)
+  maintainers:
+    - fossdd@pwned.life
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: at-spi2-core
+  binname: libatk-1.0
+  visiblename: libatk-1.0
+  version: 2.56.5
+  origversion: 2.56.5-r0
+  status: outdated
+  summary: ATK library accessibility interfaces (1.0)
+  maintainers:
+    - fossdd@pwned.life
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: at-spi2-core
+  binname: libatk-bridge-2.0
+  visiblename: libatk-bridge-2.0
+  version: 2.56.5
+  origversion: 2.56.5-r0
+  status: outdated
+  summary: GTK+2.0 module that bridges ATK to D-Bus at-spi
+  maintainers:
+    - fossdd@pwned.life
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.58.3
+  origversion: 2.58.3-r0
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core-dbg
+  visiblename: at-spi2-core-dbg
+  version: 2.58.3
+  origversion: 2.58.3-r0
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi (debug symbols)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core-dev
+  visiblename: at-spi2-core-dev
+  version: 2.58.3
+  origversion: 2.58.3-r0
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi (development files)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core-lang
+  visiblename: at-spi2-core-lang
+  version: 2.58.3
+  origversion: 2.58.3-r0
+  status: outdated
+  summary: Languages for package at-spi2-core
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core-libs
+  visiblename: at-spi2-core-libs
+  version: 2.58.3
+  origversion: 2.58.3-r0
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi (libraries)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core-systemd
+  visiblename: at-spi2-core-systemd
+  version: 2.58.3
+  origversion: 2.58.3-r0
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi (systemd files)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: at-spi2-core
+  binname: libatk-1.0
+  visiblename: libatk-1.0
+  version: 2.58.3
+  origversion: 2.58.3-r0
+  status: outdated
+  summary: ATK library accessibility interfaces (1.0)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: at-spi2-core
+  binname: libatk-bridge-2.0
+  visiblename: libatk-bridge-2.0
+  version: 2.58.3
+  origversion: 2.58.3-r0
+  status: outdated
+  summary: GTK+2.0 module that bridges ATK to D-Bus at-spi
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.60.5
+  origversion: 2.60.5-r0
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core-dbg
+  visiblename: at-spi2-core-dbg
+  version: 2.60.5
+  origversion: 2.60.5-r0
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi (debug symbols)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core-dev
+  visiblename: at-spi2-core-dev
+  version: 2.60.5
+  origversion: 2.60.5-r0
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi (development files)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core-lang
+  visiblename: at-spi2-core-lang
+  version: 2.60.5
+  origversion: 2.60.5-r0
+  status: outdated
+  summary: Languages for package at-spi2-core
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core-libs
+  visiblename: at-spi2-core-libs
+  version: 2.60.5
+  origversion: 2.60.5-r0
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi (libraries)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core-systemd
+  visiblename: at-spi2-core-systemd
+  version: 2.60.5
+  origversion: 2.60.5-r0
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi (systemd files)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: at-spi2-core
+  binname: at-spi2-core-docs
+  visiblename: at-spi2-core-docs
+  version: 2.62.2
+  origversion: 2.62.2-1
+  status: newest
+  summary: Protocol definitions and daemon for D-Bus at-spi (documentation)
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: at-spi2-core
+  binname: libatk-1.0
+  visiblename: libatk-1.0
+  version: 2.60.5
+  origversion: 2.60.5-r0
+  status: outdated
+  summary: ATK library accessibility interfaces (1.0)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: at-spi2-core
+  binname: libatk-bridge-2.0
+  visiblename: libatk-bridge-2.0
+  version: 2.60.5
+  origversion: 2.60.5-r0
+  status: outdated
+  summary: GTK+2.0 module that bridges ATK to D-Bus at-spi
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: at-spi2-core
+  binname: py3-gobject3-atspi
+  visiblename: py3-gobject3-atspi
+  version: 2.60.5
+  origversion: 2.60.5-r0
+  status: outdated
+  summary: PyGObject overrides for AT-SPI (GObject Introspection)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: at-spi2-core
+  binname: py3-gobject3-atspi-pyc
+  visiblename: py3-gobject3-atspi-pyc
+  version: 2.60.5
+  origversion: 2.60.5-r0
+  status: outdated
+  summary: Precompiled Python bytecode for py3-gobject3-atspi
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.62.2
+  origversion: 2.62.2-r0
+  status: newest
+  summary: Protocol definitions and daemon for D-Bus at-spi
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core-dbg
+  visiblename: at-spi2-core-dbg
+  version: 2.62.2
+  origversion: 2.62.2-r0
+  status: newest
+  summary: Protocol definitions and daemon for D-Bus at-spi (debug symbols)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core-dev
+  visiblename: at-spi2-core-dev
+  version: 2.62.2
+  origversion: 2.62.2-r0
+  status: newest
+  summary: Protocol definitions and daemon for D-Bus at-spi (development files)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core-lang
+  visiblename: at-spi2-core-lang
+  version: 2.62.2
+  origversion: 2.62.2-r0
+  status: newest
+  summary: Languages for package at-spi2-core
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: aosc
+  srcname: runtime-optenv32/at-spi2-core+32
+  binname: at-spi2-core+32
+  visiblename: at-spi2-core+32
+  version: 2.58.2
+  origversion: null
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi (32-bit x86 runtime)
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - gnome
+- repo: alpine_edge
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core-libs
+  visiblename: at-spi2-core-libs
+  version: 2.62.2
+  origversion: 2.62.2-r0
+  status: newest
+  summary: Protocol definitions and daemon for D-Bus at-spi (libraries)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: at-spi2-core
+  binname: at-spi2-core-systemd
+  visiblename: at-spi2-core-systemd
+  version: 2.62.2
+  origversion: 2.62.2-r0
+  status: newest
+  summary: Protocol definitions and daemon for D-Bus at-spi (systemd files)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: at-spi2-core
+  binname: libatk-1.0
+  visiblename: libatk-1.0
+  version: 2.62.2
+  origversion: 2.62.2-r0
+  status: newest
+  summary: ATK library accessibility interfaces (1.0)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: at-spi2-core
+  binname: libatk-bridge-2.0
+  visiblename: libatk-bridge-2.0
+  version: 2.62.2
+  origversion: 2.62.2-r0
+  status: newest
+  summary: GTK+2.0 module that bridges ATK to D-Bus at-spi
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: at-spi2-core
+  binname: py3-gobject3-atspi
+  visiblename: py3-gobject3-atspi
+  version: 2.62.2
+  origversion: 2.62.2-r0
+  status: newest
+  summary: PyGObject overrides for AT-SPI (GObject Introspection)
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: at-spi2-core
+  binname: py3-gobject3-atspi-pyc
+  visiblename: py3-gobject3-atspi-pyc
+  version: 2.62.2
+  origversion: 2.62.2-r0
+  status: newest
+  summary: Precompiled Python bytecode for py3-gobject3-atspi
+  maintainers:
+    - achill@achill.org
+  licenses:
+    - LGPL-2.1-or-later
 - repo: alt_p11
   srcname: at-spi2-core
   binnames:
@@ -1002,41 +1014,23 @@
     - LGPLv2+
   categories:
     - Unspecified
-- repo: amazon_2
+- repo: eurolinux_9
+  subrepo: appstream
   srcname: at-spi2-core
+  binnames:
+    - at-spi2-core
+    - at-spi2-core-devel
+    - at-spi2-core-debuginfo
+    - at-spi2-core-debugsource
   visiblename: at-spi2-core
-  version: 2.22.0
-  origversion: 2.22.0-1.amzn2
+  version: 2.40.3
+  origversion: 2.40.3-1.el9
   status: outdated
   summary: Protocol definitions and daemon for D-Bus at-spi
   licenses:
     - LGPLv2+
   categories:
     - Unspecified
-- repo: aosc
-  srcname: desktop-gnome/at-spi2-core
-  binname: at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.58.2
-  origversion: 2.58.2-2
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - gnome
-- repo: aosc
-  srcname: runtime-optenv32/at-spi2-core+32
-  binname: at-spi2-core+32
-  visiblename: at-spi2-core+32
-  version: 2.58.2
-  origversion: null
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi (32-bit x86 runtime)
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - gnome
 - repo: apertis_v2023
   subrepo: v2023/target
   srcname: at-spi2-core
@@ -1086,20 +1080,6 @@
     - pkg-a11y-devel@alioth-lists.debian.net
     - jordi@debian.org
     - sthibault@debian.org
-- repo: cygwin
-  srcname: at-spi2-core
-  binname: libatspi0
-  visiblename: libatspi0
-  version: 2.62.2
-  origversion: 2.62.2-1
-  status: newest
-  summary: AT-SPI/D-Bus registry service
-  maintainers:
-    - takashi.yano@cygwin
-  licenses:
-    - LGPL-2.1-or-later
-  categories:
-    - Libs
 - repo: apertis_v2025
   subrepo: v2025/target
   srcname: at-spi2-core
@@ -1160,16 +1140,6 @@
     - pkg-a11y-devel@alioth-lists.debian.net
     - jordi@debian.org
     - sthibault@debian.org
-- repo: crux_37
-  subrepo: opt
-  srcname: at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.56.2
-  origversion: null
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi
-  maintainers:
-    - core-ports@crux.nu
 - repo: apertis_v2027
   subrepo: v2027dev1/target
   srcname: at-spi2-core
@@ -1203,23 +1173,23 @@
 - repo: arch
   subrepo: extra
   srcname: at-spi2-core
-  binname: at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.62.2
-  origversion: 2.62.2-1
-  status: newest
-  summary: Protocol definitions and daemon for D-Bus at-spi
-  licenses:
-    - LGPL-2.1-or-later
-- repo: arch
-  subrepo: extra
-  srcname: at-spi2-core
   binname: at-spi2-core-docs
   visiblename: at-spi2-core-docs
   version: 2.62.2
   origversion: 2.62.2-1
   status: newest
   summary: Protocol definitions and daemon for D-Bus at-spi (documentation)
+  licenses:
+    - LGPL-2.1-or-later
+- repo: arch
+  subrepo: extra
+  srcname: at-spi2-core
+  binname: at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.62.2
+  origversion: 2.62.2-1
+  status: newest
+  summary: Protocol definitions and daemon for D-Bus at-spi
   licenses:
     - LGPL-2.1-or-later
 - repo: arch
@@ -1257,6 +1227,23 @@
     - alex19ep@aur
   licenses:
     - GPL2
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: at-spi2-core
+  binnames:
+    - at-spi2-core
+    - at-spi2-core-devel
+    - at-spi2-core-debuginfo
+    - at-spi2-core-debugsource
+  visiblename: at-spi2-core
+  version: 2.40.3
+  origversion: 2.40.3-1.el9
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
 - repo: artix
   subrepo: world
   srcname: at-spi2-core
@@ -1316,16 +1303,6 @@
     - LGPLv2+
   categories:
     - Unspecified
-- repo: crux_37
-  subrepo: compat-32
-  srcname: at-spi2-core-32
-  visiblename: at-spi2-core-32
-  version: 2.56.2
-  origversion: null
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi
-  maintainers:
-    - core-ports@crux.nu
 - repo: centos_stream_9
   subrepo: AppStream
   srcname: at-spi2-core
@@ -1490,6 +1467,36 @@
   version: 2.51.0
   origversion: null
   status: legacy
+- repo: crux_37
+  subrepo: opt
+  srcname: at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.56.2
+  origversion: null
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi
+  maintainers:
+    - core-ports@crux.nu
+- repo: crux_37
+  subrepo: compat-32
+  srcname: at-spi2-core-32
+  visiblename: at-spi2-core-32
+  version: 2.56.2
+  origversion: null
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi
+  maintainers:
+    - core-ports@crux.nu
+- repo: crux_38
+  subrepo: opt
+  srcname: at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.62.2
+  origversion: null
+  status: newest
+  summary: Protocol definitions and daemon for D-Bus at-spi
+  maintainers:
+    - core-ports@crux.nu
 - repo: crux_38
   subrepo: compat-32
   srcname: at-spi2-core-32
@@ -1570,6 +1577,17 @@
     - LGPL-2.1-or-later
   categories:
     - X11
+- repo: manjaro_stable
+  subrepo: multilib
+  srcname: lib32-at-spi2-core
+  binname: lib32-at-spi2-core
+  visiblename: lib32-at-spi2-core
+  version: 2.62.1
+  origversion: 2.62.1-1
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi (32-bit)
+  licenses:
+    - LGPL-2.1-or-later
 - repo: cygwin
   srcname: at-spi2-core
   binname: libatk-bridge2.0-devel
@@ -1644,6 +1662,34 @@
   srcname: at-spi2-core
   binname: libatspi-devel
   visiblename: libatspi-devel
+  version: 2.62.2
+  origversion: 2.62.2-1
+  status: newest
+  summary: AT-SPI/D-Bus registry service
+  maintainers:
+    - takashi.yano@cygwin
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - Libs
+- repo: cygwin
+  srcname: at-spi2-core
+  binname: libatspi-doc
+  visiblename: libatspi-doc
+  version: 2.62.2
+  origversion: 2.62.2-1
+  status: newest
+  summary: AT-SPI/D-Bus registry service
+  maintainers:
+    - takashi.yano@cygwin
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - Doc
+- repo: cygwin
+  srcname: at-spi2-core
+  binname: libatspi0
+  visiblename: libatspi0
   version: 2.62.2
   origversion: 2.62.2-1
   status: newest
@@ -1835,6 +1881,18 @@
     - sthibault@debian.org
   categories:
     - misc
+- repo: freebsd
+  srcname: accessibility/linux-c7-at-spi2-core
+  binname: linux-c7-at-spi2-core
+  visiblename: accessibility/linux-c7-at-spi2-core
+  version: 2.28.0
+  origversion: null
+  status: legacy
+  summary: Assistive technology service provider interface (Linux CentOS 7.9.2009)
+  maintainers:
+    - emulation@freebsd.org
+  categories:
+    - accessibility
 - repo: debian_13_backports
   subrepo: trixie-backports/main
   srcname: at-spi2-core
@@ -1867,18 +1925,6 @@
     - sthibault@debian.org
   categories:
     - misc
-- repo: pkgsrc_current
-  srcname: devel/at-spi2-core
-  binname: at-spi2-core
-  visiblename: devel/at-spi2-core
-  version: 2.62.1
-  origversion: 2.62.1nb1
-  status: outdated
-  summary: Assistive Technology Service Provider Interface Core
-  maintainers:
-    - prlw1@cam.ac.uk
-  categories:
-    - devel
 - repo: debian_14
   subrepo: forky/main
   srcname: at-spi2-core
@@ -2133,6 +2179,39 @@
     - pkg-a11y-devel@alioth-lists.debian.net
     - jordi@debian.org
     - sthibault@debian.org
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: at-spi2-core
+  binnames:
+    - at-spi2-core
+    - at-spi2-core-udeb
+    - libatspi2.0-0
+    - libatspi0-udeb
+    - libatspi2.0-dev
+    - gir1.2-atspi-2.0
+    - at-spi2-doc
+  visiblename: at-spi2-core
+  version: 2.38.0
+  origversion: 2.38.0-4+deb11u1
+  status: outdated
+  maintainers:
+    - pkg-a11y-devel@alioth-lists.debian.net
+    - jordi@debian.org
+    - sthibault@debian.org
+  categories:
+    - misc
+- repo: freebsd
+  srcname: accessibility/linux-rl9-at-spi2-core
+  binname: linux-rl9-at-spi2-core
+  visiblename: accessibility/linux-rl9-at-spi2-core
+  version: 2.40.3
+  origversion: 2.40.3_1
+  status: legacy
+  summary: Assistive technology service provider interface (Rocky Linux 9.9)
+  maintainers:
+    - emulation@freebsd.org
+  categories:
+    - accessibility
 - repo: devuan_unstable
   subrepo: unstable/main
   srcname: at-spi2-core
@@ -2184,40 +2263,6 @@
     - LGPLv2+
   categories:
     - Unspecified
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: at-spi2-core
-  binnames:
-    - at-spi2-core
-    - at-spi2-core-devel
-    - at-spi2-core-debuginfo
-    - at-spi2-core-debugsource
-  visiblename: at-spi2-core
-  version: 2.40.3
-  origversion: 2.40.3-1.el9
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: at-spi2-core
-  binnames:
-    - at-spi2-core
-    - at-spi2-core-devel
-    - at-spi2-core-debuginfo
-    - at-spi2-core-debugsource
-  visiblename: at-spi2-core
-  version: 2.40.3
-  origversion: 2.40.3-1.el9
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
 - repo: exherbo
   subrepo: x11
   srcname: dev-libs/at-spi2-core
@@ -2252,25 +2297,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: release
-  srcname: at-spi2-core
-  binnames:
-    - at-spi2-core
-    - at-spi2-core-devel
-    - atk
-    - atk-devel
-    - at-spi2-atk
-    - at-spi2-atk-devel
-  visiblename: at-spi2-core
-  version: 2.54.0
-  origversion: 2.54.0-1.fc41
-  status: legacy
-  summary: Protocol definitions and daemon for D-Bus at-spi
-  licenses:
-    - LGPL-2.1-or-later
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: updates
   srcname: at-spi2-core
   binnames:
@@ -2289,7 +2315,7 @@
     - LGPL-2.1-or-later
   categories:
     - Unspecified
-- repo: fedora_42
+- repo: fedora_41
   subrepo: release
   srcname: at-spi2-core
   binnames:
@@ -2300,8 +2326,8 @@
     - at-spi2-atk
     - at-spi2-atk-devel
   visiblename: at-spi2-core
-  version: 2.56.0
-  origversion: 2.56.0-1.fc42
+  version: 2.54.0
+  origversion: 2.54.0-1.fc41
   status: legacy
   summary: Protocol definitions and daemon for D-Bus at-spi
   licenses:
@@ -2322,6 +2348,25 @@
   version: 2.56.8
   origversion: 2.56.8-1.fc42
   status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: at-spi2-core
+  binnames:
+    - at-spi2-core
+    - at-spi2-core-devel
+    - atk
+    - atk-devel
+    - at-spi2-atk
+    - at-spi2-atk-devel
+  visiblename: at-spi2-core
+  version: 2.56.0
+  origversion: 2.56.0-1.fc42
+  status: legacy
   summary: Protocol definitions and daemon for D-Bus at-spi
   licenses:
     - LGPL-2.1-or-later
@@ -2472,30 +2517,6 @@
     - desktop@freebsd.org
   categories:
     - accessibility
-- repo: freebsd
-  srcname: accessibility/linux-c7-at-spi2-core
-  binname: linux-c7-at-spi2-core
-  visiblename: accessibility/linux-c7-at-spi2-core
-  version: 2.28.0
-  origversion: null
-  status: legacy
-  summary: Assistive technology service provider interface (Linux CentOS 7.9.2009)
-  maintainers:
-    - emulation@freebsd.org
-  categories:
-    - accessibility
-- repo: freebsd
-  srcname: accessibility/linux-rl9-at-spi2-core
-  binname: linux-rl9-at-spi2-core
-  visiblename: accessibility/linux-rl9-at-spi2-core
-  version: 2.40.3
-  origversion: 2.40.3_1
-  status: legacy
-  summary: Assistive technology service provider interface (Rocky Linux 9.9)
-  maintainers:
-    - emulation@freebsd.org
-  categories:
-    - accessibility
 - repo: gentoo
   srcname: app-accessibility/at-spi2-core
   visiblename: app-accessibility/at-spi2-core
@@ -2554,16 +2575,6 @@
   origversion: null
   status: newest
   summary: Protocol definitions and daemon for D-Bus at-spi
-- repo: msys2_clang64
-  srcname: mingw-w64-at-spi2-core
-  binname: mingw-w64-clang-x86_64-atk
-  visiblename: mingw-w64-clang-x86_64-atk
-  version: 2.62.2
-  origversion: 2.62.2-1
-  status: newest
-  summary: Interface definitions of accessibility infrastructure (mingw-w64)
-  licenses:
-    - spdx:LGPL-2.1-or-later
 - repo: kali_rolling
   subrepo: main
   srcname: at-spi2-core
@@ -2651,7 +2662,7 @@
 - repo: liguros_develop
   srcname: app-accessibility/at-spi2-core
   visiblename: app-accessibility/at-spi2-core
-  version: 2.60.7
+  version: 2.60.8
   origversion: null
   status: outdated
   summary: D-Bus accessibility specifications and registration daemon
@@ -2664,7 +2675,7 @@
 - repo: liguros_develop
   srcname: app-accessibility/at-spi2-core
   visiblename: app-accessibility/at-spi2-core
-  version: 2.58.8
+  version: 2.60.7
   origversion: null
   status: legacy
   summary: D-Bus accessibility specifications and registration daemon
@@ -2674,19 +2685,17 @@
     - LGPL-2.1+
   categories:
     - app-accessibility
-- repo: liguros_develop
-  srcname: app-accessibility/at-spi2-core
-  visiblename: app-accessibility/at-spi2-core
-  version: 2.60.6
-  origversion: null
-  status: legacy
-  summary: D-Bus accessibility specifications and registration daemon
-  maintainers:
-    - gnome@gentoo.org
+- repo: msys2_mingw
+  subrepo: x86_64
+  srcname: mingw-w64-at-spi2-core
+  binname: mingw-w64-x86_64-atk
+  visiblename: mingw-w64-x86_64-atk
+  version: 2.62.2
+  origversion: 2.62.2-1
+  status: newest
+  summary: Interface definitions of accessibility infrastructure (mingw-w64)
   licenses:
-    - LGPL-2.1+
-  categories:
-    - app-accessibility
+    - spdx:LGPL-2.1-or-later
 - repo: macports
   srcname: gnome/at-spi2-core
   binname: at-spi2-core
@@ -2749,56 +2758,12 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: at-spi2-core
-  binname: at-spi2-core-docs
-  visiblename: at-spi2-core-docs
-  version: 2.62.1
-  origversion: 2.62.1-1
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi (documentation)
-  licenses:
-    - LGPL-2.1-or-later
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: at-spi2-core
   binname: at-spi2-core
   visiblename: at-spi2-core
   version: 2.62.1
   origversion: 2.62.1-1
   status: outdated
   summary: Protocol definitions and daemon for D-Bus at-spi
-  licenses:
-    - LGPL-2.1-or-later
-- repo: manjaro_stable
-  subrepo: multilib
-  srcname: lib32-at-spi2-core
-  binname: lib32-at-spi2-core
-  visiblename: lib32-at-spi2-core
-  version: 2.62.1
-  origversion: 2.62.1-1
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi (32-bit)
-  licenses:
-    - LGPL-2.1-or-later
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: at-spi2-core
-  binname: at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.62.2
-  origversion: 2.62.2-1
-  status: newest
-  summary: Protocol definitions and daemon for D-Bus at-spi
-  licenses:
-    - LGPL-2.1-or-later
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: at-spi2-core
-  binname: at-spi2-core-docs
-  visiblename: at-spi2-core-docs
-  version: 2.62.2
-  origversion: 2.62.2-1
-  status: newest
-  summary: Protocol definitions and daemon for D-Bus at-spi (documentation)
   licenses:
     - LGPL-2.1-or-later
 - repo: manjaro_testing
@@ -2815,6 +2780,17 @@
 - repo: manjaro_unstable
   subrepo: extra
   srcname: at-spi2-core
+  binname: at-spi2-core-docs
+  visiblename: at-spi2-core-docs
+  version: 2.62.2
+  origversion: 2.62.2-1
+  status: newest
+  summary: Protocol definitions and daemon for D-Bus at-spi (documentation)
+  licenses:
+    - LGPL-2.1-or-later
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: at-spi2-core
   binname: at-spi2-core
   visiblename: at-spi2-core
   version: 2.62.2
@@ -2824,28 +2800,26 @@
   licenses:
     - LGPL-2.1-or-later
 - repo: manjaro_unstable
-  subrepo: extra
-  srcname: at-spi2-core
-  binname: at-spi2-core-docs
-  visiblename: at-spi2-core-docs
+  subrepo: multilib
+  srcname: lib32-at-spi2-core
+  binname: lib32-at-spi2-core
+  visiblename: lib32-at-spi2-core
   version: 2.62.2
   origversion: 2.62.2-1
   status: newest
-  summary: Protocol definitions and daemon for D-Bus at-spi (documentation)
+  summary: Protocol definitions and daemon for D-Bus at-spi (32-bit)
   licenses:
     - LGPL-2.1-or-later
-- repo: ubi_8
-  subrepo: appstream
-  srcname: at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.28.0
-  origversion: 2.28.0-1.el8
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi
+- repo: msys2_clang64
+  srcname: mingw-w64-at-spi2-core
+  binname: mingw-w64-clang-x86_64-atk
+  visiblename: mingw-w64-clang-x86_64-atk
+  version: 2.62.2
+  origversion: 2.62.2-1
+  status: newest
+  summary: Interface definitions of accessibility infrastructure (mingw-w64)
   licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
+    - spdx:LGPL-2.1-or-later
 - repo: msys2_clangarm64
   srcname: mingw-w64-at-spi2-core
   binname: mingw-w64-clang-aarch64-atk
@@ -2856,17 +2830,24 @@
   summary: Interface definitions of accessibility infrastructure (mingw-w64)
   licenses:
     - spdx:LGPL-2.1-or-later
-- repo: msys2_mingw
-  subrepo: x86_64
-  srcname: mingw-w64-at-spi2-core
-  binname: mingw-w64-x86_64-atk
-  visiblename: mingw-w64-x86_64-atk
+- repo: slackware64_15_0
+  subrepo: slackware64
+  binname: at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.42.0
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_current
+  subrepo: slackware64
+  binname: at-spi2-core
+  visiblename: at-spi2-core
   version: 2.62.2
-  origversion: 2.62.2-1
+  origversion: null
   status: newest
-  summary: Interface definitions of accessibility infrastructure (mingw-w64)
-  licenses:
-    - spdx:LGPL-2.1-or-later
+  maintainers:
+    - volkerdi@slackware.com
 - repo: msys2_ucrt64
   srcname: mingw-w64-at-spi2-core
   binname: mingw-w64-ucrt-x86_64-atk
@@ -2967,12 +2948,6 @@
     - thunze@github
   licenses:
     - LGPL-2.1-or-later
-- repo: pld
-  srcname: at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.60.7
-  origversion: 2.60.7-1
-  status: outdated
 - repo: nix_stable_26_05
   srcname: atk
   visiblename: at-spi2-core
@@ -2982,6 +2957,71 @@
   summary: Assistive Technology Service Provider Interface protocol definitions and daemon for D-Bus
   maintainers:
     - 7c6f434c@mail.ru
+    - rjl931189261@126.com
+    - jtojnar@gmail.com
+    - hey@winston.sh
+    - hello@capypara.de
+    - thunze@github
+  licenses:
+    - LGPL-2.1-or-later
+- repo: nix_stable_26_11
+  srcname: at-spi2-atk
+  visiblename: at-spi2-core
+  version: 2.62.1
+  origversion: null
+  status: outdated
+  summary: Assistive Technology Service Provider Interface protocol definitions and daemon for D-Bus
+  maintainers:
+    - rjl931189261@126.com
+    - jtojnar@gmail.com
+    - hey@winston.sh
+    - hello@capypara.de
+    - thunze@github
+  licenses:
+    - LGPL-2.1-or-later
+- repo: nix_stable_26_11
+  srcname: at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.62.1
+  origversion: null
+  status: outdated
+  summary: Assistive Technology Service Provider Interface protocol definitions and daemon for D-Bus
+  maintainers:
+    - rjl931189261@126.com
+    - jtojnar@gmail.com
+    - hey@winston.sh
+    - hello@capypara.de
+    - thunze@github
+  licenses:
+    - LGPL-2.1-or-later
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.42.0
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: openindiana
+  subrepo: hipster
+  srcname: at-spi2-core
+  binname: gnome/accessibility/at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.62.1
+  origversion: null
+  status: legacy
+  summary: DBus interface definitions for AT-SPI (Assistive Technology Service Provider Interface)
+  categories:
+    - Desktop (GNOME)/Libraries
+- repo: nix_stable_26_11
+  srcname: atk
+  visiblename: at-spi2-core
+  version: 2.62.1
+  origversion: null
+  status: outdated
+  summary: Assistive Technology Service Provider Interface protocol definitions and daemon for D-Bus
+  maintainers:
     - rjl931189261@126.com
     - jtojnar@gmail.com
     - hey@winston.sh
@@ -3062,23 +3102,6 @@
   visiblename: at-spi2-core
   version: 2.36.0
   origversion: 2.36.0-1.oe2003sp4
-  status: outdated
-  summary: The At-Spi2 Core package is a part of the GNOME Accessibility Project.
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-- repo: openeuler_22_03_lts_sp1
-  srcname: at-spi2-core
-  binnames:
-    - at-spi2-core
-    - at-spi2-core-devel
-    - at-spi2-core-help
-    - at-spi2-core-debuginfo
-    - at-spi2-core-debugsource
-  visiblename: at-spi2-core
-  version: 2.42.0
-  origversion: 2.42.0-2.oe2203sp1
   status: outdated
   summary: The At-Spi2 Core package is a part of the GNOME Accessibility Project.
   licenses:
@@ -3253,17 +3276,6 @@
   binname: gnome/accessibility/at-spi2-core
   visiblename: at-spi2-core
   version: 2.62.0.1
-  origversion: null
-  status: legacy
-  summary: DBus interface definitions for AT-SPI (Assistive Technology Service Provider Interface)
-  categories:
-    - Desktop (GNOME)/Libraries
-- repo: openindiana
-  subrepo: hipster
-  srcname: at-spi2-core
-  binname: gnome/accessibility/at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.62.1
   origversion: null
   status: legacy
   summary: DBus interface definitions for AT-SPI (Assistive Technology Service Provider Interface)
@@ -3541,14 +3553,6 @@
     - LGPLv2+
   categories:
     - System/Libraries
-- repo: ptxdist
-  srcname: at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.58.1
-  origversion: null
-  status: outdated
-  licenses:
-    - LGPL-2.0-or-later AND LGPL-2.1-or-later AND AFL-2.1
 - repo: openmandriva_cooker
   subrepo: main/release
   srcname: at-spi2-core
@@ -3561,11 +3565,11 @@
     - libatspi-devel
   visiblename: at-spi2-core
   version: 2.62.2
-  origversion: 1:2.62.2-1
+  origversion: 1:2.62.2-2
   status: newest
   summary: Protocol definitions and daemon for D-Bus at-spi
   maintainers:
-    - angrypenguinpoland@gmail.com
+    - bero@lindev.ch
   licenses:
     - LGPLv2+
   categories:
@@ -3617,28 +3621,6 @@
     - LGPL-2.1-or-later
   categories:
     - System/GUI/GNOME
-- repo: parabola
-  subrepo: extra
-  srcname: at-spi2-core
-  binname: at-spi2-core-docs
-  visiblename: at-spi2-core-docs
-  version: 2.62.1
-  origversion: 2.62.1-1
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi (documentation)
-  licenses:
-    - LGPL-2.1-or-later
-- repo: parabola
-  subrepo: extra
-  srcname: at-spi2-core
-  binname: at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.62.1
-  origversion: 2.62.1-1
-  status: outdated
-  summary: Protocol definitions and daemon for D-Bus at-spi
-  licenses:
-    - LGPL-2.1-or-later
 - repo: pardus_21
   subrepo: main
   srcname: at-spi2-core
@@ -3656,27 +3638,6 @@
   status: outdated
   maintainers:
     - pkg-a11y-devel@alioth-lists.debian.net
-    - jordi@debian.org
-    - sthibault@debian.org
-  categories:
-    - misc
-- repo: ubuntu_14_04
-  subrepo: trusty/main
-  srcname: at-spi2-core
-  binnames:
-    - at-spi2-core
-    - at-spi2-core-dbg
-    - libatspi2.0-0
-    - libatspi2.0-dev
-    - libatspi2.0-0-dbg
-    - gir1.2-atspi-2.0
-    - at-spi2-doc
-  visiblename: at-spi2-core
-  version: 2.10.2.is.2.10.1
-  origversion: 2.10.2.is.2.10.1-0ubuntu1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
     - jordi@debian.org
     - sthibault@debian.org
   categories:
@@ -3792,6 +3753,32 @@
     - prlw1@cam.ac.uk
   categories:
     - devel
+- repo: pkgsrc_current
+  srcname: devel/at-spi2-core
+  binname: at-spi2-core
+  visiblename: devel/at-spi2-core
+  version: 2.62.1
+  origversion: 2.62.1nb1
+  status: outdated
+  summary: Assistive Technology Service Provider Interface Core
+  maintainers:
+    - prlw1@cam.ac.uk
+  categories:
+    - devel
+- repo: pld
+  srcname: at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.60.7
+  origversion: 2.60.7-1
+  status: outdated
+- repo: ptxdist
+  srcname: at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.58.1
+  origversion: null
+  status: outdated
+  licenses:
+    - LGPL-2.0-or-later AND LGPL-2.1-or-later AND AFL-2.1
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: at-spi2-core
@@ -4034,19 +4021,12 @@
     - LGPLv2.1+
   categories:
     - System/Libraries
-- repo: vcpkg
-  srcname: at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.44.1
-  origversion: null
-  status: outdated
-  summary: Base DBus XML interfaces for accessibility, the accessibility registry daemon, and atspi library.
 - repo: side
   srcname: runtime/_base_/at-spi2-core
   visiblename: at-spi2-core
-  version: 2.60.6
+  version: 2.62.2
   origversion: null
-  status: outdated
+  status: newest
   summary: Base DBus XML interfaces for accessibility, the accessibility registry daemon, and atspi library.
   maintainers:
     - uglyside@yandex.ru
@@ -4068,33 +4048,6 @@
   version: 2.62.2
   origversion: null
   status: newest
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackware64_15_0
-  subrepo: slackware64
-  binname: at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.42.0
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.62.2
-  origversion: null
-  status: newest
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackwarearm_15_0
-  subrepo: slackware
-  binname: at-spi2-core
-  visiblename: at-spi2-core
-  version: 2.42.0
-  origversion: null
-  status: outdated
   maintainers:
     - volkerdi@slackware.com
 - repo: slitaz_i486
@@ -4302,6 +4255,39 @@
   summary: Assistive Technology Service Provider Interface (AT-SPI)
   maintainers:
     - termux@github
+- repo: ubi_8
+  subrepo: appstream
+  srcname: at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.28.0
+  origversion: 2.28.0-1.el8
+  status: outdated
+  summary: Protocol definitions and daemon for D-Bus at-spi
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+- repo: ubuntu_14_04
+  subrepo: trusty/main
+  srcname: at-spi2-core
+  binnames:
+    - at-spi2-core
+    - at-spi2-core-dbg
+    - libatspi2.0-0
+    - libatspi2.0-dev
+    - libatspi2.0-0-dbg
+    - gir1.2-atspi-2.0
+    - at-spi2-doc
+  visiblename: at-spi2-core
+  version: 2.10.2.is.2.10.1
+  origversion: 2.10.2.is.2.10.1-0ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - jordi@debian.org
+    - sthibault@debian.org
+  categories:
+    - misc
 - repo: ubuntu_16_04
   subrepo: xenial/main
   srcname: at-spi2-core
@@ -4484,38 +4470,6 @@
   categories:
     - misc
 - repo: ubuntu_26_04
-  subrepo: resolute/main
-  srcname: at-spi2-core
-  binnames:
-    - at-spi2-core
-    - at-spi2-common
-    - at-spi2-core-udeb
-    - libatspi2.0-0t64
-    - libatspi0-udeb
-    - libatspi2.0-dev
-    - gir1.2-atspi-2.0
-    - at-spi2-doc
-    - libatk-adaptor
-    - libatk-adaptor-udeb
-    - libatk-bridge2.0-0t64
-    - libatk-bridge-2.0-0-udeb
-    - libatk-bridge2.0-dev
-    - libatk1.0-0t64
-    - libatk1.0-udeb
-    - libatk1.0-dev
-    - libatk1.0-doc
-    - gir1.2-atk-1.0
-  visiblename: at-spi2-core
-  version: 2.60.0
-  origversion: 2.60.0-1
-  status: legacy
-  maintainers:
-    - pkg-a11y-devel@alioth-lists.debian.net
-    - jordi@debian.org
-    - sthibault@debian.org
-  categories:
-    - misc
-- repo: ubuntu_26_04
   subrepo: resolute-updates/main
   srcname: at-spi2-core
   binnames:
@@ -4543,6 +4497,38 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - jordi@debian.org
+    - sthibault@debian.org
+  categories:
+    - misc
+- repo: ubuntu_26_04
+  subrepo: resolute/main
+  srcname: at-spi2-core
+  binnames:
+    - at-spi2-core
+    - at-spi2-common
+    - at-spi2-core-udeb
+    - libatspi2.0-0t64
+    - libatspi0-udeb
+    - libatspi2.0-dev
+    - gir1.2-atspi-2.0
+    - at-spi2-doc
+    - libatk-adaptor
+    - libatk-adaptor-udeb
+    - libatk-bridge2.0-0t64
+    - libatk-bridge-2.0-0-udeb
+    - libatk-bridge2.0-dev
+    - libatk1.0-0t64
+    - libatk1.0-udeb
+    - libatk1.0-dev
+    - libatk1.0-doc
+    - gir1.2-atk-1.0
+  visiblename: at-spi2-core
+  version: 2.60.0
+  origversion: 2.60.0-1
+  status: legacy
+  maintainers:
+    - pkg-a11y-devel@alioth-lists.debian.net
     - jordi@debian.org
     - sthibault@debian.org
   categories:
@@ -4643,6 +4629,13 @@
     - sthibault@debian.org
   categories:
     - misc
+- repo: vcpkg
+  srcname: at-spi2-core
+  visiblename: at-spi2-core
+  version: 2.44.1
+  origversion: null
+  status: outdated
+  summary: Base DBus XML interfaces for accessibility, the accessibility registry daemon, and atspi library.
 - repo: void_x86_64
   subrepo: x86_64
   srcname: at-spi2-core
