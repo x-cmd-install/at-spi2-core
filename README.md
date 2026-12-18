@@ -14,11 +14,11 @@ x install at-spi2-core
 
 ## Code insight
 
-Total: **52,582** lines of code across **325** files in the top 5 languages.
+Total: **52,591** lines of code across **325** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 41,486 | 12,101 | 7,864 | 145 |
+| C | 41,495 | 12,111 | 7,865 | 145 |
 | CHeader | 5,329 | 5,575 | 1,686 | 113 |
 | Xml | 1,508 | 2,993 | 277 | 34 |
 | ReStructuredText | 1,116 | 0 | 359 | 13 |
@@ -36,37 +36,18 @@ Total: **52,582** lines of code across **325** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6386
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6389
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 18 |
-| last60d | 2026-10-18 | 0 | 0 | 0 | 0 | 0 | 26 |
-| 90d | 2026-09-18 | 0 | 0 | 0 | 0 | 0 | 33 |
-| last180d | 2026-06-20 | 0 | 0 | 0 | 0 | 0 | 57 |
-| 360d | 2025-12-22 | 0 | 0 | 0 | 0 | 0 | 118 |
-| last720d | 2024-12-27 | 0 | 0 | 0 | 0 | 0 | 317 |
-
-## Distribution status
-
-Reported by **301** distros on [repology.org](https://repology.org/project/at-spi2-core). **90** are ✅ on the latest upstream release, **181** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.56.2` | 🪦 legacy |
-| Debian 14 | `2.56.2` | 🪦 legacy |
-| Debian 13 | `2.56.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.60.0` | 🪦 legacy |
-| Ubuntu 24.04 LTS | `2.52.0` | ⚠️ outdated |
-| Arch | `2.62.2` | ✅ latest |
-| Homebrew | `2.62.2` | ✅ latest |
-| Fedora rawhide | `2.62.2` | ✅ latest |
-| Nix unstable | `2.62.1` | ⚠️ outdated |
-| Void | `2.56.5` | ⚠️ outdated |
-| Alpine edge | `2.62.2` | ✅ latest |
-| openSUSE Tumbleweed | `2.62.2` | ✅ latest |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-19 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-28 | 0 | 0 | 0 | 0 | 0 | 320 |
 
 ## Improve this data
 
@@ -77,4 +58,4 @@ Install metadata for at-spi2-core lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T04:39:53Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T03:55:17Z._
