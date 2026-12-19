@@ -14,11 +14,11 @@ x install at-spi2-core
 
 ## Code insight
 
-Total: **52,591** lines of code across **325** files in the top 5 languages.
+Total: **52,600** lines of code across **325** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 41,495 | 12,111 | 7,865 | 145 |
+| C | 41,504 | 12,117 | 7,868 | 145 |
 | CHeader | 5,329 | 5,575 | 1,686 | 113 |
 | Xml | 1,508 | 2,993 | 277 | 34 |
 | ReStructuredText | 1,116 | 0 | 359 | 13 |
@@ -36,18 +36,18 @@ Total: **52,591** lines of code across **325** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6389
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6392
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-28 | 0 | 0 | 0 | 0 | 0 | 320 |
+| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 24 |
+| last60d | 2026-10-20 | 0 | 0 | 0 | 0 | 0 | 32 |
+| 90d | 2026-09-20 | 0 | 0 | 0 | 0 | 0 | 39 |
+| last180d | 2026-06-22 | 0 | 0 | 0 | 0 | 0 | 63 |
+| 360d | 2025-12-24 | 0 | 0 | 0 | 0 | 0 | 124 |
+| last720d | 2024-12-29 | 0 | 0 | 0 | 0 | 0 | 323 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for at-spi2-core lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T03:55:17Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T03:51:00Z._
