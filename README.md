@@ -32,41 +32,22 @@ Total: **53,852** lines of code across **328** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 32 · **Forks**: 19 · **Open issues**: 0 · **Contributors**: 292
+- **Stars**: 32 · **Forks**: 19 · **Open issues**: 0 · **Contributors**: 293
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6405
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6406
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 34 |
-| last60d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 43 |
-| 90d | 2026-09-29 | 0 | 0 | 0 | 0 | 0 | 48 |
-| last180d | 2026-07-01 | 0 | 0 | 0 | 0 | 0 | 72 |
-| 360d | 2026-01-02 | 0 | 0 | 0 | 0 | 0 | 135 |
-| last720d | 2025-01-07 | 0 | 0 | 0 | 0 | 0 | 336 |
-
-## Distribution status
-
-Reported by **307** distros on [repology.org](https://repology.org/project/at-spi2-core). **107** are ✅ on the latest upstream release, **166** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.56.2` | 🪦 legacy |
-| Debian 14 | `2.62.2` | ✅ latest |
-| Debian 13 | `2.56.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.60.0` | 🪦 legacy |
-| Ubuntu 24.04 LTS | `2.52.0` | ⚠️ outdated |
-| Arch | `2.62.2` | ✅ latest |
-| Homebrew | `2.62.2` | ✅ latest |
-| Fedora rawhide | `2.62.2` | ✅ latest |
-| Nix unstable | `2.62.1` | ⚠️ outdated |
-| Void | `2.56.5` | ⚠️ outdated |
-| Alpine edge | `2.62.2` | ✅ latest |
-| openSUSE Tumbleweed | `2.62.2` | ✅ latest |
+| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 35 |
+| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 44 |
+| 90d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 49 |
+| last180d | 2026-07-02 | 0 | 0 | 0 | 0 | 0 | 73 |
+| 360d | 2026-01-03 | 0 | 0 | 0 | 0 | 0 | 136 |
+| last720d | 2025-01-08 | 0 | 0 | 0 | 0 | 0 | 335 |
 
 ## Improve this data
 
@@ -77,4 +58,4 @@ Install metadata for at-spi2-core lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T04:46:33Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T05:54:21Z._

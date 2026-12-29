@@ -32,41 +32,22 @@ x install at-spi2-core
 
 ## 流行度
 
-- **Star**: 32 · **Fork**: 19 · **开放 issue**: 0 · **贡献者**: 292
+- **Star**: 32 · **Fork**: 19 · **开放 issue**: 0 · **贡献者**: 293
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 6405
+- **发布数**: 0 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 6406
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 34 |
-| last60d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 43 |
-| 90d | 2026-09-29 | 0 | 0 | 0 | 0 | 0 | 48 |
-| last180d | 2026-07-01 | 0 | 0 | 0 | 0 | 0 | 72 |
-| 360d | 2026-01-02 | 0 | 0 | 0 | 0 | 0 | 135 |
-| last720d | 2025-01-07 | 0 | 0 | 0 | 0 | 0 | 336 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/at-spi2-core) 上共有 **307** 个发行版报告此项目。**107** 个 ✅ 已是最新上游版本，**166** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.56.2` | 🪦 legacy |
-| Debian 14 | `2.62.2` | ✅ latest |
-| Debian 13 | `2.56.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.60.0` | 🪦 legacy |
-| Ubuntu 24.04 LTS | `2.52.0` | ⚠️ outdated |
-| Arch | `2.62.2` | ✅ latest |
-| Homebrew | `2.62.2` | ✅ latest |
-| Fedora rawhide | `2.62.2` | ✅ latest |
-| Nix unstable | `2.62.1` | ⚠️ outdated |
-| Void | `2.56.5` | ⚠️ outdated |
-| Alpine edge | `2.62.2` | ✅ latest |
-| openSUSE Tumbleweed | `2.62.2` | ✅ latest |
+| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 35 |
+| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 44 |
+| 90d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 49 |
+| last180d | 2026-07-02 | 0 | 0 | 0 | 0 | 0 | 73 |
+| 360d | 2026-01-03 | 0 | 0 | 0 | 0 | 0 | 136 |
+| last720d | 2025-01-08 | 0 | 0 | 0 | 0 | 0 | 335 |
 
 ## 改进这些数据
 
@@ -77,4 +58,4 @@ at-spi2-core 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T04:46:33Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T05:54:21Z._
