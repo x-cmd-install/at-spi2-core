@@ -36,18 +36,18 @@ Total: **53,852** lines of code across **328** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6406
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6408
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 35 |
-| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 44 |
-| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 49 |
-| last180d | 2026-07-03 | 0 | 0 | 0 | 0 | 0 | 73 |
-| 360d | 2026-01-04 | 0 | 0 | 0 | 0 | 0 | 136 |
-| last720d | 2025-01-09 | 0 | 0 | 0 | 0 | 0 | 334 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 37 |
+| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 46 |
+| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 51 |
+| last180d | 2026-07-04 | 0 | 0 | 0 | 0 | 0 | 75 |
+| 360d | 2026-01-05 | 0 | 0 | 0 | 0 | 0 | 138 |
+| last720d | 2025-01-10 | 0 | 0 | 0 | 0 | 0 | 336 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for at-spi2-core lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T04:55:03Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T04:58:54Z._
