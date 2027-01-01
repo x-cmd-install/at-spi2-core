@@ -42,12 +42,31 @@ x install at-spi2-core
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 37 |
-| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 46 |
-| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 51 |
-| last180d | 2026-07-04 | 0 | 0 | 0 | 0 | 0 | 75 |
-| 360d | 2026-01-05 | 0 | 0 | 0 | 0 | 0 | 138 |
-| last720d | 2025-01-10 | 0 | 0 | 0 | 0 | 0 | 336 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 37 |
+| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 46 |
+| 90d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 51 |
+| last180d | 2026-07-05 | 0 | 0 | 0 | 0 | 0 | 75 |
+| 360d | 2026-01-06 | 0 | 0 | 0 | 0 | 0 | 138 |
+| last720d | 2025-01-11 | 0 | 0 | 0 | 0 | 0 | 334 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/at-spi2-core) 上共有 **307** 个发行版报告此项目。**107** 个 ✅ 已是最新上游版本，**166** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2.56.2` | 🪦 legacy |
+| Debian 14 | `2.62.2` | ✅ latest |
+| Debian 13 | `2.56.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.60.0` | 🪦 legacy |
+| Ubuntu 24.04 LTS | `2.52.0` | ⚠️ outdated |
+| Arch | `2.62.2` | ✅ latest |
+| Homebrew | `2.62.2` | ✅ latest |
+| Fedora rawhide | `2.62.2` | ✅ latest |
+| Nix unstable | `2.62.1` | ⚠️ outdated |
+| Void | `2.56.5` | ⚠️ outdated |
+| Alpine edge | `2.62.2` | ✅ latest |
+| openSUSE Tumbleweed | `2.62.2` | ✅ latest |
 
 ## 改进这些数据
 
@@ -58,4 +77,4 @@ at-spi2-core 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T04:58:54Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T05:20:34Z._
