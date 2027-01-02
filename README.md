@@ -42,31 +42,12 @@ Total: **53,852** lines of code across **328** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 37 |
-| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 46 |
-| 90d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 51 |
-| last180d | 2026-07-05 | 0 | 0 | 0 | 0 | 0 | 75 |
-| 360d | 2026-01-06 | 0 | 0 | 0 | 0 | 0 | 138 |
-| last720d | 2025-01-11 | 0 | 0 | 0 | 0 | 0 | 334 |
-
-## Distribution status
-
-Reported by **307** distros on [repology.org](https://repology.org/project/at-spi2-core). **107** are ✅ on the latest upstream release, **166** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.56.2` | 🪦 legacy |
-| Debian 14 | `2.62.2` | ✅ latest |
-| Debian 13 | `2.56.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.60.0` | 🪦 legacy |
-| Ubuntu 24.04 LTS | `2.52.0` | ⚠️ outdated |
-| Arch | `2.62.2` | ✅ latest |
-| Homebrew | `2.62.2` | ✅ latest |
-| Fedora rawhide | `2.62.2` | ✅ latest |
-| Nix unstable | `2.62.1` | ⚠️ outdated |
-| Void | `2.56.5` | ⚠️ outdated |
-| Alpine edge | `2.62.2` | ✅ latest |
-| openSUSE Tumbleweed | `2.62.2` | ✅ latest |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 0 | 37 |
+| last60d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 46 |
+| 90d | 2026-10-04 | 0 | 0 | 0 | 0 | 0 | 51 |
+| last180d | 2026-07-06 | 0 | 0 | 0 | 0 | 0 | 75 |
+| 360d | 2026-01-07 | 0 | 0 | 0 | 0 | 0 | 138 |
+| last720d | 2025-01-12 | 0 | 0 | 0 | 0 | 0 | 328 |
 
 ## Improve this data
 
@@ -77,4 +58,4 @@ Install metadata for at-spi2-core lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T05:20:33Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T04:50:33Z._
